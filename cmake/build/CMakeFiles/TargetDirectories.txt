@@ -1,0 +1,3 @@
+/home/minec/pravdina/cmake/build/CMakeFiles/Example.dir
+/home/minec/pravdina/cmake/build/CMakeFiles/edit_cache.dir
+/home/minec/pravdina/cmake/build/CMakeFiles/rebuild_cache.dir
